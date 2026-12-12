@@ -3,7 +3,7 @@
 
 package:
   name: r-ryacas
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 05e8bc0a28ec744000adcbf641599cf87d1aef7faf8222bb34cbc31c4832daf4
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
